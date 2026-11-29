@@ -10,7 +10,7 @@ I am a Geoinformatics postgraduate student interested in geospatial technologies
 - **Remote Sensing:** Google Earth Engine, ERDAS Imagine
 - **Programming:** Python, JavaScript
 - **Geospatial Python:** GeoPandas, Rasterio, Pandas
-- **Spatial Analysis:** LULC, NDVI, NDWI, LST, UHI
+- **Spatial Analysis:** LULC, NDVI, NDWI, LST-UHI
 - **Other Interests:** GeoAI, LiDAR, Photogrammetry
 
 ### 📌 Featured Projects
