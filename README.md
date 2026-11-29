@@ -30,4 +30,6 @@ I am a Geoinformatics postgraduate student interested in geospatial technologies
 ### 📫 Connect With Me
 
 - LinkedIn: https://linkedin.com/in/sudip-adhikary-38445237a
+- <img width="883" height="633" alt="image" src="https://github.com/user-attachments/assets/bed85375-d141-4d58-8993-391c1b7d5b2a" />
+
 
