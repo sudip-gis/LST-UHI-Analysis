@@ -63,7 +63,7 @@ The toolbox accepts the following input parameters:
 ### Toolbox Parameter Interface
 
 <p align="center">
-  <img src="screenshots/02_toolbox_outputs.png" width="900" alt="ArcGIS Pro LST UHI Toolbox Parameters and Outputs">
+  <img src="outputs/maps/Landsat8_MTL_Calibrated_North24Parganas_Toolbox.png" width="900" alt="ArcGIS Pro LST UHI Toolbox Parameters and Outputs">
 </p>
 
 ---
