@@ -19,7 +19,7 @@ The toolbox integrates raster preprocessing, spectral calculations, vegetation a
 ### Project Preview – Toolbox Interface
 
 <p align="center">
-  <img src="Tollbx_Interface.png" width="900" alt="LST UHI ArcGIS Pro Python Toolbox Interface">
+  <img src="outputs/maps/LST_UHI_Toolbox_Interface_Side_by_Side.png" width="900" alt="LST UHI ArcGIS Pro Python Toolbox Interface">
 </p>
 
 ---
