@@ -120,7 +120,7 @@ The following section presents the spatial outputs generated through the toolbox
 ### 7.1 Average Land Surface Temperature (LST)
 
 <p align="center">
-  <img src="[outputs/maps/AVG_LST.png](https://github.com/sudip-gis/LST-UHI-Analysis/blob/main/outputs/maps/AVG_LST.jpg)" width="900" alt="Average Land Surface Temperature Map">
+  <img src="outputs/maps/AVG_LST.jpg" width="900" alt="Average Land Surface Temperature Map">
 </p>
 
 ### 7.2 Urban Heat Island (UHI)
