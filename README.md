@@ -108,7 +108,7 @@ The toolbox generates 15 raster outputs.
 ### Generated Output Interface
 
 <p align="center">
-  <img src="screenshots/02_toolbox_outputs.png" width="900" alt="Generated LST UHI Raster Outputs">
+  <img src="outputs/maps/outputs.png" width="900" alt="Generated LST UHI Raster Outputs">
 </p>
 
 ---
