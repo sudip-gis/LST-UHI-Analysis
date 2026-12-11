@@ -126,19 +126,19 @@ The following section presents the spatial outputs generated through the toolbox
 ### 7.2 Urban Heat Island (UHI)
 
 <p align="center">
-  <img src="outputs/maps/UHI.png" width="900" alt="Urban Heat Island Map">
+  <img src="outputs/maps/UHI.jpg" width="900" alt="Urban Heat Island Map">
 </p>
 
 ### 7.3 Surface Urban Heat Island (SUHI)
 
 <p align="center">
-  <img src="outputs/maps/SUHI.png" width="900" alt="Surface Urban Heat Island Map">
+  <img src="outputs/maps/SUHI.jpg" width="900" alt="Surface Urban Heat Island Map">
 </p>
 
 ### 7.4 Urban Thermal Field Variance Index (UFTVI)
 
 <p align="center">
-  <img src="outputs/maps/UFTVI.png" width="900" alt="Urban Thermal Field Variance Index Map">
+  <img src="outputs/maps/UFTVI.jpg" width="900" alt="Urban Thermal Field Variance Index Map">
 </p>
 
 ---
